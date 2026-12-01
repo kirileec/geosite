@@ -4,3 +4,4 @@ domain:unity.com
 domain:unity3d.com
 domain:on.aws
 domain:supabase.co
+domain:epicgames.dev
